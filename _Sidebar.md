@@ -1,0 +1,6 @@
+- [Inicio](https://github.com/MarshallGomez1103/DAYS-Integracion_continua/wiki/Home)
+- [El pipeline](https://github.com/MarshallGomez1103/DAYS-Integracion_continua/wiki/El-pipeline)
+- [Evidencias](https://github.com/MarshallGomez1103/DAYS-Integracion_continua/wiki/Evidencias)
+- [Cobertura](https://github.com/MarshallGomez1103/DAYS-Integracion_continua/wiki/Cobertura)
+- [Rama protegida](https://github.com/MarshallGomez1103/DAYS-Integracion_continua/wiki/Rama-protegida)
+- [Reflexión final](https://github.com/MarshallGomez1103/DAYS-Integracion_continua/wiki/Reflexion-final)
